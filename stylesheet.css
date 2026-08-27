@@ -1,80 +1,56 @@
 .navbar-container{
-    display:flex;
-    justify-content:space-between;
-    flex-direction:row;
-    padding: 10px 20px;
-
-}
-.navbar-items{
-    display:flex;
-    flex-direction:row;
-    justify-content:space-between;
-    list-style-type:none;
-    width:40%;
-}
-.home-container{
-    display:flex;
-    flex-direction:row;
-    justify-content:center;
-    padding:70px;
-
-}
-.home-text-container{
-    width:40%;
-
-  
-}
-.home-image-container{
-    width:60%;
-}
-.home-text-container h1{
-    font-family:poppins;
-    font-weight:800;
-    font-style:extrabold;
-    font-size: 108px;
-    color:#000000;
-    letter-spacing: 0px;
-    line-height: 102px;
-   
-}
-.home-text-container p{
-    font-family:poppins;
-    font-weight: 600;
-    font-style:semisolid;
-    font-size: 16px;
-    color:#5A5959;
-    letter-spacing: 0px;
-    line-height: 100%;
-
-   
-}
-.shopnow-btn{
-    background-color:#D01C28;
-    color:white;
-    border:none;
-    padding:10px ;
-
-}
-.category-btn{
-    background-color:white;
-   
-    padding:10px ;
-}
-.login-btn{
-    background-color:#D01C28;
-    color:white;
-    border:none;
-    padding:10px ;
-    
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    padding: 10px 50px;
 }
 button{
-    cursor:pointer;
-
+    cursor: pointer;
+}
+.navbar-items{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    list-style-type: none;
+    width: 40%;
+}
+.navbar-btn button{
+    background-color: #D01C28;
+    color: white;
+    border: none;
+    padding: 10px;
+}
+.home-container{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    padding-top: 70px;
+}
+.home-text-container{
+    width: 35%;
+}
+.home-text-container h1{
+    font-size: 80px;
+}
+.home-img-container{
+    width: 40%;
 }
 .home-container-btns{
-    display:flex;
-   
-    justify-content:space-between;
-    width:30%;
-   
+    display: flex;
+    justify-content: space-between;
+    width: 35%;
+}
+.shopnow-btn{
+    background-color: #D01C28;
+    color: white;
+    border: none;
+    padding: 10px;
+    cursor: pointer;
+}
+
+.category-btn{
+    background-color: white;
+    color: black;
+    border: 1px solid black;
+    padding: 10px;
 }
